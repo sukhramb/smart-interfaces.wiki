@@ -3,15 +3,16 @@ Team Name: Simple & Smart
 Team members: (i) Sanjeev Kumar
 	      (ii) Sukhram Bharti
 
-Chatbot Title – Lending Helper 
+**Chatbot Title – Lending Helper **
 
-Inspiration: 
+**Inspiration: **
 This chatbot will help our customers to help with their Lending requirements. Right now for below requirements, our customers, either visit Relationship Managers in their nearest branch or do it by their self. We want to do the following by Artificial Intelligence.
 a.	Check the status of their Lending application
 b.	Initiate new Lending application
 c.	Closure of any existing in- progress Lending application.
 
-Solution Description: 
+**Solution Description**
+
 Our chatbot will help customer as below.
 a. It will welcome them and ask for their problem.
 b. It will be able to help them to get their Lending application request status, initiate new request or drop any existing Lending application request.
