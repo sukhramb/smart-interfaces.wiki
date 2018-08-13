@@ -1,4 +1,4 @@
-**Team Name: Simple & Smart**
+**Team Name: Simple & Smart Interfaces**
 
 **Team members**
 
@@ -8,13 +8,18 @@
 **Chatbot Title – Lending Helper**
 
 **Inspiration**
+The human computer interaction is and will be changing like never before. Automatic Speech Recognition(ASR), Natural Language Processing/Understanding (NLP/NLU) and Text To Speech (TTS) makes it possible to interact with computers using natural language in form of voice and text respectively. Availability of ASR, NLU and TTS services and API from leading cloud vendors makes it easy to adopt these technologies within enterprise. 
 
-This chatbot will help our customers to help with their Lending requirements. Right now for below requirements, our customers, either visit Relationship Managers in their nearest branch or do it by their self. We want to do the following by Artificial Intelligence.
-a.	Check the status of their Lending application
-b.	Initiate new Lending application
-c.	Closure of any existing in- progress Lending application.
+
 
 **Solution Description**
+
+This Lending Helper chat-bot solution is providing intelligent help for customers to their Lending requirements. 
+
+The  solution provide following capability through chat channel.
+* Initiate new Lending application
+* Check the status of their Lending application
+* Closure of any existing in-progress Lending application.
 
 Our chatbot will help customer as below.
 a. It will welcome them and ask for their problem.
