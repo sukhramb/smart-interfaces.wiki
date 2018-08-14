@@ -22,18 +22,17 @@ The  solution provide capability to serve below customer intetnets through chat 
 * Check the status of their Lending application
 * Closure of any existing in-progress Lending application.
 
-Our chatbot will help customer as below.
-a. It will welcome them and ask for their problem.
-b. It will be able to help them to get their Lending application request status, initiate new request or drop any existing Lending application request.
-c. If customer wants to know their Lending application request status, it will ask for either Lending application request number or combination of Customer name, RM name and Loan amount.
-d. If customer wants to initiate new Lending application, it will ask customer name and loan amount. After initiating request, it will give Lending application number and RM name.
-e. If customer wants to closure of any Lending application, it will ask for Lending application request number, loan amount, customer name and reason.
-f. If customer is looking for any other query apart from above mentioned points, it will ask them to get in touch with RM of nearest branch location.
+<  >
 
 
 Built with: 
 
-< Technology used >
+* Watson Assistant
+* IBM Cloudant DB
+* NodeJS
+* IBM Cloud Function
+* Watson Discovery
+* Watson Tone Analyser
 
 Actors: 
 
