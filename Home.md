@@ -42,10 +42,18 @@ Accomplishment :
 
 < what makes you feeling great with this chat? What you have accomplished >
 
-What I Learnt: <tbd>
+What I Learnt: 
 
-Challenges: <hurdles and issues while developing the Chatbot>
+<tbd>
 
-What’s next: <tbd>
+Challenges: 
 
-Try it out: <tbd>
+<hurdles and issues while developing the Chatbot>
+
+What’s next: 
+
+<tbd>
+
+Try it out: 
+
+<tbd>
