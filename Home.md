@@ -22,7 +22,8 @@ The  solution provide capability to serve below customer intetnets through chat 
 * Check the status of their Lending application
 * Closure of any existing in-progress Lending application.
 
-< to include more details >
+
+
 
 
 Built with: 
