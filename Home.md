@@ -17,7 +17,7 @@ The human computer interaction is/will be changing like never before! Automatic 
 
 This Lending Helper chat-bot solution is providing intelligent help for customers to their Lending requirements. 
 
-The  solution provide capability to serve below customer intetnets through chat channel.
+The  solution provide capability to serve below customer intents through chat channel.
 * Initiate new Lending application
 * Check the status of their Lending application
 * Closure of any existing in-progress Lending application.
