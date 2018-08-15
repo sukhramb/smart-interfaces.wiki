@@ -22,7 +22,7 @@ The  solution provide capability to serve below customer intents through chat ch
 * Check the status of their Lending application
 * Closure of any existing in-progress Lending application.
 
-
+![](https://github.com/sukhramb/smart-interfaces/blob/master/chat-architecture.png)
 
 
 
@@ -37,7 +37,7 @@ Built with:
 
 Actors: 
 
-< dialog between whom >
+
 
 Accomplishment :  
 
