@@ -26,20 +26,20 @@ The  solution provide capability to serve below customer intents through chat ch
 
 
 
-Built with: 
+**Built with:** 
 
-* Watson Assistant
-* IBM Cloudant DB
-* NodeJS
-* IBM Cloud Function
-* Watson Discovery
+*  NodeJS
+*  Watson Assistant
 * Watson Tone Analyser
+* Watson Discovery
+* IBM Cloud Function
+* IBM Cloudant DB
 
-Actors: 
+**Actors:** 
 
 
 
-Accomplishment :  
+**Accomplishment :**  
 
 < what makes you feeling great with this chat? What you have accomplished >
 
