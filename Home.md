@@ -21,6 +21,7 @@ The  solution provide capability to serve below customer intents through chat ch
 * Initiate new Lending application
 * Check the status of their Lending application
 * Closure of any existing in-progress Lending application.
+* General FAQ around Lending.
 
 ![](https://github.com/sukhramb/smart-interfaces/blob/master/chat-architecture.png)
 
